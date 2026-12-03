@@ -4,7 +4,7 @@
 
 <p align="center"><em>; i'm vegeta [veg(e), veggie, vegetable] :3</em></p>
 
-<p align="center"><em>; my pronouns are she / him, or any ♡ </em></p>
+<p align="center"><em>; my pronouns are she / him (bigender) ♡ </em></p>
 
 <p align="center">──────────────────── 気 ────────────────────</p>
 
