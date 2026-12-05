@@ -17,3 +17,8 @@
  <h3 align="center">
   <b><i>⸝⸝⸝ 𝔴𝔢𝔩𝔠𝔬𝔪𝔢 𝔱𝔬 𝔪𝔶 𝔰𝔭𝔞𝔠𝔢  ⊹ ࣪ ˖</i></b>
 </h3>
+
+<p align="center">
+  <img src="./assets/.png" width="100">
+</p>
+<p align="center">
