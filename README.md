@@ -4,13 +4,13 @@
 <p align="center">
 
 <p align="center">
-  <img src="./assets/jewelsdivider.png" width="150">
+  <img src="./assets/lacedivider.png" width="200">
   <b><i>絶 対 に 許 さ な い 。。。</i></b>
-  <img src="./assets/jewelsdivider.png" width="150">
+  <img src="./assets/lacedivider.png" width="200">
 </p>
 
 <p align="center">
-  <img src="./assets/picmix.com_2952448.png" width="700">
+  <img src="./assets/picmix.com_2952448.png" width="750">
 </p>
 <p align="center">
  
