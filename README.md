@@ -47,3 +47,17 @@
 <p align="center">
  <b><i>𝔦'𝔪 𝔰𝔬𝔪𝔢𝔱𝔦𝔪𝔢𝔰 𝔞𝔣𝔨 / 𝔟𝔲𝔰𝔶 (𝔪𝔬𝔰𝔱𝔩𝔶 𝔴𝔦𝔱𝔥 𝔦𝔯𝔩 𝔰𝔱𝔲𝔣𝔣) , 𝔰𝔬 𝔦𝔣 𝔶𝔬𝔲 𝔴𝔥𝔦𝔰𝔭𝔢𝔯 𝔪𝔢 𝔦 𝔪𝔦𝔤𝔥𝔱 𝔫𝔬𝔱 𝔞𝔫𝔰𝔴𝔢𝔯 </i></b>
  </p>
+ <p align="center">
+ <b><i>𝔦 𝔩𝔬𝔳𝔢 𝔩𝔦𝔰𝔱𝔢𝔫𝔦𝔫𝔤 𝔱𝔬 𝔪𝔲𝔰𝔦𝔠 .ᐟ 𝔪𝔶 𝔣𝔞𝔳𝔬𝔯𝔦𝔱𝔢 𝔤𝔢𝔫𝔯𝔢𝔰 𝔞𝔯𝔢 𝔪𝔢𝔱𝔞𝔩 / 𝔦𝔫𝔡𝔲𝔰𝔱𝔯𝔦𝔞𝔩 𝔪𝔢𝔱𝔞𝔩 / 𝔱𝔥𝔯𝔞𝔰𝔥 𝔪𝔢𝔱𝔞𝔩 , 𝔰𝔶𝔫𝔱𝔥-𝔭𝔬𝔭 / 𝔢𝔩𝔢𝔠𝔱𝔯𝔬-𝔭𝔬𝔭 𝔞𝔫𝔡 𝔨𝔯𝔲𝔰𝔥𝔠𝔩𝔲𝔟 𖹭</i></b>
+ </p>
+
+<p align="center">
+  <img src="./assets/angelwingdivider.png" width="150">
+</p>
+<p align="center">
+<h3 align="center">
+  <b><i>₊⊹ 𝔦𝔫𝔱 / 𝔡𝔫𝔦 </i></b>
+</h3>
+<p align="center">
+  <img src="./assets/lacedivider.png" width="500">
+</p>
