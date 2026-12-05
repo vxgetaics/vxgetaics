@@ -19,6 +19,6 @@
 </h3>
 
 <p align="center">
-  <img src="./assets/.png" width="100">
+  <img src="./assets/dragonball.png" width="30">
 </p>
 <p align="center">
