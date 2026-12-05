@@ -7,7 +7,7 @@
 <p align="center">
 
 <p align="center">
-  <img src="./assets/picmix.com_2065952.gif" width="500">
+  <img src="./assets/.gif" width="500">
 </p>
 <p align="center">
 
