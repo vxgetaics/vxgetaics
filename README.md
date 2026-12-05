@@ -4,9 +4,9 @@
 <p align="center">
 
 <p align="center">
-  <span style="font-size: 34px;">
-    <b><i>絶 対 に 許 さ な い 。。。</i></b>
-  </span>
+  <img src="./assets/jewelsdivider.png" width="150">
+  <b><i>絶 対 に 許 さ な い 。。。</i></b>
+  <img src="./assets/jewelsdivider.png" width="150">
 </p>
 
 <p align="center">
