@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./assets/220256.gif" width="800">
+  <img src="./assets/220256.gif" width="500">
 </p>
