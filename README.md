@@ -16,12 +16,18 @@
  
  <h3 align="center">
   <b><i>⸝⸝⸝ 𝔴𝔢𝔩𝔠𝔬𝔪𝔢 𝔱𝔬 𝔪𝔶 𝔰𝔭𝔞𝔠𝔢  ⊹ ࣪ ˖</i></b>
-</h3>
+</h1>
 
 <p align="center">
   <img src="./assets/dragonball.png" width="30">
 </p>
 <p align="center">
-<h3 align="center">
+
+<p align="center">
+  <img src="./assets/.png" width="350">
+</p>
+<p align="center">
+  
+  <h3 align="center">
   <b><i>𝔞𝔟𝔬𝔲𝔱 𝔪𝔢 </i></b>
 </h3>
