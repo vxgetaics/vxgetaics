@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/picmix.com_2952448.png" width="600">
+  <img src="./assets/picmix.com_2952448.png" width="700">
 </p>
 <p align="center">
  
@@ -33,4 +33,4 @@
  <p align="center">
  <b><i>𝔦 𝔤𝔬 𝔟𝔶 𝔳𝔢𝔤𝔢𝔱𝔞 , 𝔣𝔬𝔯 𝔣𝔯𝔦𝔢𝔫𝔡𝔰/𝔠𝔩𝔬𝔰𝔢 𝔣𝔯𝔦𝔢𝔫𝔡𝔰 𝔳𝔢𝔤 𝔬𝔯 𝔳𝔢𝔤𝔤𝔦𝔢 .ᐟ 𖹭</i></b>
  </p>
-under construction :C
+still wip
