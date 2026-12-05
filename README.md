@@ -11,5 +11,5 @@
 </p>
 <p align="center">
 
-page is work in progress, hold on tight ! <3
+page is work in progress, hold on tight ! <3 (takin a small break)
 
