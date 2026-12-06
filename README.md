@@ -5,9 +5,13 @@
 <p align="center">
 
 <p align="center">
+  <a href="https://raw.githubusercontent.com/vxgetaics/vxgetaics/main/assets/lacedivider.png">
   <img src="./assets/lacedivider.png" width="150">
+</a>
   <b><i>自分らしく生きよう。</i></b>
+  <a href="https://raw.githubusercontent.com/vxgetaics/vxgetaics/main/assets/lacedivider.png">
   <img src="./assets/lacedivider.png" width="150">
+</a>
 </p>
 
 <p align="center">
@@ -27,8 +31,9 @@
 </h1>
 
 <p align="center">
+  <a href="https://raw.githubusercontent.com/vxgetaics/vxgetaics/main/assets/angelwingdivider.png">
   <img src="./assets/angelwingdivider.png" width="150">
-</p>
+</a>
 <p align="center">
   
   <h3 align="center">
