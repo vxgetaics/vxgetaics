@@ -11,8 +11,9 @@
 </p>
 
 <p align="center">
+  <a href="https://raw.githubusercontent.com/vxgetaics/vxgetaics/main/assets/picmix.com_2952448.png">
   <img src="./assets/picmix.com_2952448.png" width="700">
-</p>
+</a>
 <p align="center">
  
  <h3 align="center">
