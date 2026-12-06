@@ -99,4 +99,4 @@
   <b><i>₊⊹ 𝔫𝔬𝔱 𝔬𝔫 𝔱𝔥𝔢 𝔩𝔦𝔰𝔱? 𝔣𝔢𝔢𝔩 𝔣𝔯𝔢𝔢 𝔱𝔬 𝔦𝔫𝔱𝔢𝔯𝔞𝔠𝔱 , 𝔧𝔲𝔰𝔱 𝔟𝔢 𝔫𝔦𝔠𝔢 𖹭</i></b>
 </h3>
 
-[page is stil work in progress 😔]
+[page is still work in progress 😔]
