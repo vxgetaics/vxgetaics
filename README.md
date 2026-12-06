@@ -22,13 +22,10 @@
  
  <h3 align="center">
   <b><i>⸝⸝ 𝔴𝔢𝔩𝔠𝔬𝔪𝔢 𝔱𝔬 𝔪𝔶 𝔰𝔭𝔞𝔠𝔢 .ᐟ ⊹ ࣪ ˖</i></b>
-</h1>
- <h3 align="center">
-  <b><i>𝔯𝔢𝔞𝔡 𝔟𝔢𝔣𝔬𝔯𝔢 𝔦𝔫𝔱𝔢𝔯𝔞𝔠𝔱𝔦𝔫𝔤 (𝔭𝔩𝔢𝔞𝔰𝔢)</i></b>
-</h1>
+</h3>
 <h3 align="center">
   <b><i>⊹</i></b>
-</h1>
+</h3>
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/vxgetaics/vxgetaics/main/assets/angelwingdivider.png">
@@ -77,6 +74,9 @@
 <p align="center">
 <h3 align="center">
   <b><i>₊⊹ 𝔡𝔫𝔦 𝔩𝔦𝔰𝔱</i></b>
+</h3>
+  <h3 align="center">
+  <b><i>𝔯𝔢𝔞𝔡 𝔟𝔢𝔣𝔬𝔯𝔢 𝔦𝔫𝔱𝔢𝔯𝔞𝔠𝔱𝔦𝔫𝔤 (𝔭𝔩𝔢𝔞𝔰𝔢)</i></b>
 </h3>
 <p align="center">
   <a href="https://raw.githubusercontent.com/vxgetaics/vxgetaics/main/assets/lacedivider.png">
