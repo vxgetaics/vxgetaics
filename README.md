@@ -40,7 +40,9 @@
   <b><i>₊⊹ 𝔞𝔟𝔬𝔲𝔱 𝔪𝔢 </i></b>
 </h3>
 <p align="center">
+  <a href="https://raw.githubusercontent.com/vxgetaics/vxgetaics/main/assets/lacedivider.png">
   <img src="./assets/lacedivider.png" width="500">
+</a>
 </p>
  <p align="center">
  <b><i>𝔦 𝔤𝔬 𝔟𝔶 𝔳𝔢𝔤𝔢𝔱𝔞 , 𝔣𝔬𝔯 𝔣𝔯𝔦𝔢𝔫𝔡𝔰 / 𝔠𝔩𝔬𝔰𝔢 𝔣𝔯𝔦𝔢𝔫𝔡𝔰 𝔳𝔢𝔤 𝔬𝔯 𝔳𝔢𝔤𝔤𝔦𝔢 .ᐟ 𖹭</i></b>
@@ -68,14 +70,18 @@
  </p>
 
 <p align="center">
+  <a href="https://raw.githubusercontent.com/vxgetaics/vxgetaics/main/assets/angelwingdivider.png">
   <img src="./assets/angelwingdivider.png" width="150">
+</a>
 </p>
 <p align="center">
 <h3 align="center">
   <b><i>₊⊹ 𝔡𝔫𝔦 𝔩𝔦𝔰𝔱</i></b>
 </h3>
 <p align="center">
+  <a href="https://raw.githubusercontent.com/vxgetaics/vxgetaics/main/assets/lacedivider.png">
   <img src="./assets/lacedivider.png" width="500">
+</a>
 </p>
 <p align="center">
   <b><i>𝔥𝔬𝔪𝔬𝔭𝔥𝔬𝔟𝔢𝔰 , 𝔱𝔯𝔞𝔫𝔰𝔭𝔥𝔬𝔟𝔢𝔰 , 𝔯𝔞𝔠𝔦𝔰𝔱𝔰 , 𝔢𝔱𝔠 .</i></b>
