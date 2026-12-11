@@ -112,4 +112,5 @@
   <b><i>₊⊹ 𝔫𝔬𝔱 𝔬𝔫 𝔱𝔥𝔢 𝔩𝔦𝔰𝔱? 𝔣𝔢𝔢𝔩 𝔣𝔯𝔢𝔢 𝔱𝔬 𝔦𝔫𝔱𝔢𝔯𝔞𝔠𝔱 , 𝔧𝔲𝔰𝔱 𝔟𝔢 𝔫𝔦𝔠𝔢 𖹭</i></b>
 </h3>
 
-[page is still work in progress i'm thinking what to add 😔]
+<p align="center">
+[@PonyTown-collective - 𝔳𝔦𝔰𝔦𝔱 𝔦𝔣 𝔶𝔬𝔲 𝔴𝔞𝔫𝔱 𝔱𝔬 𝔫𝔬𝔪𝔦𝔫𝔞𝔱𝔢 𝔶𝔬𝔲𝔯𝔰𝔢𝔩𝔣 , 𝔶𝔬𝔲𝔯 𝔣𝔯𝔦𝔢𝔫𝔡 𝔬𝔯 𝔰𝔬𝔪𝔢𝔬𝔫𝔢 𝔢𝔩𝔰𝔢 !]
