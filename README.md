@@ -113,5 +113,5 @@
 </h3>
 
 <p align="center">
-<a href="https://github.com/PonyTown-collective">@PonyTown-collective</a> - 𝔳𝔦𝔰𝔦𝔱 𝔦𝔣 𝔶𝔬𝔲 𝔴𝔞𝔫𝔱 𝔱𝔬 𝔫𝔬𝔪𝔦𝔫𝔞𝔱𝔢 𝔶𝔬𝔲𝔯𝔰𝔢𝔩𝔣 , 𝔶𝔬𝔲𝔯 𝔣𝔯𝔦𝔢𝔫𝔡 𝔬𝔯 𝔰𝔬𝔪𝔢𝔬𝔫𝔢 𝔢𝔩𝔰𝔢 .ᐟ
+<a href="https://github.com/PonyTown-collective">@PonyTown-collective</a> , <a href="https://github.com/pt-everypony">@pt-everypony</a> - 𝔳𝔦𝔰𝔦𝔱 𝔦𝔣 𝔶𝔬𝔲 𝔴𝔞𝔫𝔱 𝔱𝔬 𝔫𝔬𝔪𝔦𝔫𝔞𝔱𝔢 𝔶𝔬𝔲𝔯𝔰𝔢𝔩𝔣 , 𝔶𝔬𝔲𝔯 𝔣𝔯𝔦𝔢𝔫𝔡 𝔬𝔯 𝔰𝔬𝔪𝔢𝔬𝔫𝔢 𝔢𝔩𝔰𝔢 .ᐟ
 </p>
